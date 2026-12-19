@@ -75,7 +75,7 @@ const network = computed(() => (['mainnet', 'testnet', 'devnet'] as const).find(
       <li>
         Check that the signing address is the signer you expect: an address shown only on this page cannot vouch for itself. Compare it with the one in the
         <a href="https://docs.meddleware.co.uk/blockchain/sui/status-and-roadmap" rel="noopener noreferrer">Meddleware guides</a> and in the
-        <a href="https://github.com/meddleware-org/content-hub-service#the-roadmap-snapshot-signer" rel="noopener noreferrer">content hub's README</a>.
+        <a href="https://github.com/meddleware-hq/content-hub-service#the-roadmap-snapshot-signer" rel="noopener noreferrer">content hub's README</a>.
       </li>
     </ol>
   </details>

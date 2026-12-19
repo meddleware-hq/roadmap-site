@@ -27,7 +27,7 @@ The five lenses added from RFC to CONF had their front-matter fields recorded in
 **Hosting:** static-server 0.1.11 image
 **Embedding hosts:** none
 **VITE_* inventory:** VITE_SITE_NAME, VITE_SITE_DESCRIPTION, VITE_SITE_URL
-**Images:** quay.io/meddleware-org/roadmap-site (0.0.2)
+**Images:** quay.io/meddleware/roadmap-site (0.0.2)
 **Base images:** node:26-slim@sha256:0d1e3358… (build, $BUILDPLATFORM) · static-server:0.1.11@sha256:94685b94… (runtime)
 **Runtime user:** 65534   **Runtime FS:** read-only
 **Deployed by:** the instance's `post-bootstrap/content-hub/` (C9)

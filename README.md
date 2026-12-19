@@ -2,7 +2,7 @@
 
 The public roadmap of a content hub: the phases and items that have been made public, with their status. A Vue 3
 site on `@meddleware/ui`, served by static-server. Data: `GET /public/v1/roadmap` on the same host, which the
-ingress routes to the hub's public process ([content-hub-service](https://github.com/meddleware-org/content-hub-service)).
+ingress routes to the hub's public process ([content-hub-service](https://github.com/meddleware-hq/content-hub-service)).
 
 **Status:** the roadmap page works against the hub's public routes.
 
