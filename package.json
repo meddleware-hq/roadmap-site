@@ -1,6 +1,6 @@
 {
   "name": "roadmap-site",
-  "version": "0.0.15",
+  "version": "0.0.16",
   "private": true,
   "description": "Public roadmap site of the content hub: what is planned, in progress and done. Vue 3 on @meddleware/ui, served by static-server.",
   "license": "0BSD",
@@ -28,14 +28,14 @@
     "lhci": "npm run build && lhci autorun"
   },
   "dependencies": {
-    "@meddleware/design-tokens": "^0.1.18",
-    "@meddleware/ui": "^0.1.51",
-    "@meddleware/web-utils": "^0.0.9",
+    "@meddleware/design-tokens": "^0.1.19",
+    "@meddleware/ui": "^0.1.52",
+    "@meddleware/web-utils": "^0.0.10",
     "vue": "^3.5.46"
   },
   "devDependencies": {
     "@lhci/cli": "^0.16.1",
-    "@meddleware/frontend-config": "^0.0.23",
+    "@meddleware/frontend-config": "^0.0.24",
     "@playwright/test": "~1.66.0",
     "@types/node": "~26.6.11",
     "@vitejs/plugin-vue": "^6.1.0",
