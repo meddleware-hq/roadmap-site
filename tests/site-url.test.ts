@@ -5,6 +5,7 @@ import { canonicalUrl } from '../scripts/site-url'
 
 describe('the canonical address', () => {
   it('is empty when none is given, and a plain https address gets one trailing slash', () => {
+    // No address means no canonical link; with one, the path always ends in exactly one slash, and a port is kept.
     expect(canonicalUrl(undefined)).toBe('')
     expect(canonicalUrl('')).toBe('')
     expect(canonicalUrl('https://roadmap.example.org')).toBe('https://roadmap.example.org/')
@@ -15,6 +16,7 @@ describe('the canonical address', () => {
 
   // Each form carries a stand-in secret (or is not an https address at all): the build stops, and the message holds neither the secret nor the host.
   it.each([
+    // Credentials in the authority, a query, a fragment, a scheme other than https, no scheme, markup and a space.
     'https://user:hunter2@roadmap.example.org/',
     'https://hunter2@roadmap.example.org/',
     'https://roadmap.example.org/?key=hunter2',
